@@ -1,0 +1,48 @@
+Matéria AP1 de Padrões e Projetos de software
+
+Software
+-> Introdução 
+
+
+Ciclo de vida
+-> Processos: sequenciais, incrementais, evolutivos
+-> Modelo cascata, incremental e espiral(pros e contras) 
+
+
+Prototipagem
+-> O que ajuda?
+
+
+Tipos de manutenção de software
+-> Conhecer os tipos
+
+
+Saap X Saas
+-> Diferenças e exemplos
+
+
+RUP
+-> Fases do RUP
+-> Disciplinas
+
+
+Requisitos
+-> Funcionais x Não Funcionais
+-> Levantar requisitos (Funcionais e não funcionais) de um contexto específico
+
+
+Casos de uso
+-> Como funciona e identifica-los 
+-> Extend x Include
+-> Diagrama
+
+
+Documentação de caso de uso
+-> So para olhar a matéria
+
+
+
+
+
+
+
